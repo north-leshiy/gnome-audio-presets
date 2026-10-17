@@ -1,5 +1,8 @@
 # Audio Presets
 
+[![extensions.gnome.org](https://img.shields.io/badge/extensions.gnome.org-Audio%20Presets-4a86cf?logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/11324/audio-presets/)
+[![Release](https://img.shields.io/github/v/release/north-leshiy/gnome-audio-presets)](https://github.com/north-leshiy/gnome-audio-presets/releases)
+
 A GNOME Shell extension that switches your audio **output and input together with one click**.
 
 <p align="center"><img src="docs/screenshot.png" alt="Audio Presets menu" width="420"></p>
@@ -32,6 +35,14 @@ A GNOME Shell extension that switches your audio **output and input together wit
 - BlueZ, for Bluetooth devices
 
 ## Install
+
+From [extensions.gnome.org](https://extensions.gnome.org/extension/11324/audio-presets/)
+(pending review): install it from the page in a browser or with Extension Manager,
+no logout needed.
+
+From a release: download the zip from
+[Releases](https://github.com/north-leshiy/gnome-audio-presets/releases), then
+`gnome-extensions install audio-presets@north-leshiy.github.io.shell-extension.zip`.
 
 From source:
 
