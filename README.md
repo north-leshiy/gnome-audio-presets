@@ -30,14 +30,14 @@ A GNOME Shell extension that switches your audio **output and input together wit
 
 ## Requirements
 
-- GNOME Shell 50
+- GNOME Shell 50 or 51
 - PipeWire (the Shell talks to it through its PulseAudio layer)
 - BlueZ, for Bluetooth devices
 
 ## Install
 
 From [extensions.gnome.org](https://extensions.gnome.org/extension/11324/audio-presets/)
-(pending review): install it from the page in a browser or with Extension Manager,
+you can install it in a browser or with Extension Manager,
 no logout needed.
 
 From a release: download the zip from

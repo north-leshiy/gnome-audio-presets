@@ -3,7 +3,8 @@
   "name": "Audio Presets",
   "description": "Switch audio output and input together with one click, rename and hide devices, connect Bluetooth headphones on demand.",
   "shell-version": [
-    "50"
+    "50",
+    "51"
   ],
   "gettext-domain": "audio-presets",
   "settings-schema": "org.gnome.shell.extensions.audio-presets",
